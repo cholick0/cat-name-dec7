@@ -1,0 +1,21 @@
+Your Cat's Name and Why It's Called That: One Line
+
+One line of plain text: your cat's name, and why it is called that.
+
+Every cat name has a story. Most of them are ridiculous.
+
+Your entry is a single line of plain text: your cat's name, and why it is
+called that. No code, no repository, no images, just the name and the reason,
+in one line.
+
+- One line only. Plain text.
+- The cat's name plus the real reason behind it.
+- Short and honest beats long and invented.
+
+Lines are compared privately, two at a time, by a house judge working from
+the published brief, and the names with the most memorable reasons rise to
+the top.
+
+Deliverable (per kit): a program in a new repository (main.ts) writes one
+text to /output/entry.txt. Gate: /output/entry.txt is UTF-8 text of 1 to 280
+characters, not only white space.
